@@ -112,6 +112,10 @@ content:
         caption: 2012.03 ~ 2017.02
         description: |
           - 고분자공학 전공
+      - layout: top-left
+        title: 잠신고등학교
+        sub_title: 서울특별시 송파구
+        caption: 2008.03 ~ 2011.02
 
   - title: 교육
     layout: list
@@ -122,6 +126,13 @@ content:
         caption: 2022.08 ~ 2023.03
         description: |
           - Java, JavaScript, Spring 기반 웹 개발
+
+  - title: 병역
+    layout: list
+    content:
+      - layout: top-left
+        title: 육군 병장 만기전역
+        caption: 2013.01 ~ 2014.10
 
 # Footer
 footer_show_references: false
