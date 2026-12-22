@@ -36,27 +36,17 @@ content:
         caption: 2023.04 ~ 재직 중
         quote: 공공 고용·민원 업무 시스템 개발 및 운영
         description: |
-          **민원 첨부파일 복제·동기화 기능** (Spring Boot, MyBatis, JSP, jQuery, Oracle)
+          고용보험 실업급여 시스템 개발 및 운영 (2024 ~ 현재)
 
-          - 저장할 때 서버에서 파일을 새로 복사하도록 설계해 원본 파일 보호
-          - 공통 모듈을 수정하지 않고 기존 필수·개수 검증을 복제 파일에도 적용
-          - 등록·수정·삭제를 구분하는 동기화 로직 개발
+          - 웹·모바일 서비스와 내부 행정 시스템의 화면, 서버, SQL 개발
+          - 신청·신고 업무의 요구사항 분석과 기능 개선
+          - 첨부파일 관리, 달력 입력 등 업무 기능 개발
+          - 데이터 오류와 느린 쿼리의 원인 분석 및 개선
 
-          **이직확인서 신고 기능 개선, 개발 중** (Nexacro, Java, Oracle)
+          직업훈련(HRD-Net) 행정 시스템 개발 및 운영 (2023.04 ~ 2024)
 
-          - 보수합산 대상자가 여러 사업장과 두 가지 서식으로 신고할 수 있도록 확장
-          - 일반 신고의 기존 규칙은 분리해 기존 업무에 주는 영향 최소화
-
-          **근로일 달력과 근로기간 산정 기능** (Nexacro, JavaScript, iBatis, Oracle)
-
-          - Grid 기반 달력을 직접 구현하고 최근 4주 근로기간을 산정하는 로직 개발
-
-          **오류 개선과 성능 분석** (JSP, jQuery, Oracle, WhaTap)
-
-          - 외부 조인 조건 누락으로 일부 사업장이 조회되지 않던 문제 수정
-          - 느린 쿼리의 실행계획을 분석해 인덱스 선두 컬럼이 쓰이지 않은 원인 규명
-
-          **고용24 전환 개발 참여** (xPlatform, Nexacro)
+          - 사업주별 지원금액 산정 로직 개선
+          - xPlatform 화면을 Nexacro로 전환 및 고도화
 
       - layout: top-left
         title: 엠티어(EMTIER)
@@ -99,9 +89,13 @@ content:
     layout: list
     content:
       - layout: left
-        title: 정보처리기사
-      - layout: left
         title: SQLD
+        sub_title: 한국데이터산업진흥원
+        caption: 2024.04
+      - layout: left
+        title: 정보처리기사
+        sub_title: 한국산업인력공단
+        caption: 2023.11
 
   - title: 학력
     layout: list
