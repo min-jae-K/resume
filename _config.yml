@@ -9,93 +9,98 @@ version: 2
 name: 강민재
 title: BackEnd Engineer
 email: jisung1202@naver.com
-# email_title: Email (Email title override)
-phone: 010-3336-3891
-# phone_title: Phone (Phone title override)
 website: https://cogito-new.tistory.com/
-# website_title: Web (Website title override)
 
 # Dark Mode (true/false/never)
 darkmode: true
 
 # Social links
-github_username:  InRedwave
-linkedin_username:
-
-# Additional icon links
-additional_links:
-  - title: Link name
-    icon: Font Awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-    url: Link url (eg. https://google.com)
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
-#   url: Link url (eg. https://google.com)
-
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
+github_username: min-jae-K
 
 # About Section
-# about_title: About Me (Use this to override about section title)
-about_profile_image: images/minJaeKang.jpeg
-about_content: | # this will include new lines to allow paragraphs
-  `개발 경력`    : 1년
-  Java & Spring 기반 BackEnd 개발자로 **공공기관 SM 유지보수** 경험을 가지고 있습니다.
-  
+about_content: |
+  `개발 경력` : 2023.04 ~ 재직 중
+  Java, Spring Boot, JSP, Oracle로 **공공 고용·민원 시스템을 개발하고 운영**합니다. 화면, 서버, SQL을 함께 개발하며, 공통 코드를 건드리지 않고 기존 기능을 지키면서 새 요구를 반영합니다.
+
   `엔지니어 경력` : 1년 11개월
-  Color PR 생산기술 엔지니어 경력을 가지고 있습니다.
+  Color PR 생산기술 엔지니어로 공정 자동화 프로그램을 설정하고 관리했습니다.
+
 content:
-  - title: Work Experience # Title for the section
-    layout: list # Type of content section (list/text)
+  - title: Work Experience
+    layout: list
     content:
       - layout: top-left
         title: 오티아이(OTI)
-        sub_title : Backend Engineer
-        caption : 2023.04 ~ Present
-        link: https://opentop.co.kr/
-        quote: >
-          공공기관 SM 업무 수행
-        description: | 
-          - 고용 24 전환 개발 경험 (xPlatform, Nexacro 활용)
-          - 유지보수 업무 수행
+        sub_title: Backend Engineer
+        caption: 2023.04 ~ 재직 중
+        quote: 공공 고용·민원 업무 시스템 개발 및 운영
+        description: |
+          **민원 첨부파일 복제·동기화 기능** (Spring Boot, MyBatis, JSP, jQuery, Oracle)
+
+          - 저장할 때 서버에서 파일을 새로 복사하도록 설계해 원본 파일 보호
+          - 공통 모듈을 수정하지 않고 기존 필수·개수 검증을 복제 파일에도 적용
+          - 등록·수정·삭제를 구분하는 동기화 로직 개발
+
+          **이직확인서 신고 기능 개선, 개발 중** (Nexacro, Java, Oracle)
+
+          - 보수합산 대상자가 여러 사업장과 두 가지 서식으로 신고할 수 있도록 확장
+          - 일반 신고의 기존 규칙은 분리해 기존 업무에 주는 영향 최소화
+
+          **근로일 달력과 근로기간 산정 기능** (Nexacro, JavaScript, iBatis, Oracle)
+
+          - Grid 기반 달력을 직접 구현하고 최근 4주 근로기간을 산정하는 로직 개발
+
+          **오류 개선과 성능 분석** (JSP, jQuery, Oracle, WhaTap)
+
+          - 외부 조인 조건 누락으로 일부 사업장이 조회되지 않던 문제 수정
+          - 느린 쿼리의 실행계획을 분석해 인덱스 선두 컬럼이 쓰이지 않은 원인 규명
+
+          **고용24 전환 개발 참여** (xPlatform, Nexacro)
+
       - layout: top-left
         title: 엠티어(EMTIER)
-        sub_title : Engineer
-        caption : 2020.08 ~ 2022.06
-        link: https://www.emtier.com/
-        quote: >
-        description : |
-          - 공정 자동화 프로그램 설정, 관리 경험
-          - Color PR 제품 생산 기술 업무 경험
+        sub_title: 생산기술 엔지니어
+        caption: 2020.08 ~ 2022.06
+        description: |
+          - Color PR 제품 생산기술 업무
+          - 공정 자동화 프로그램 설정·관리, 신규 프로그램 도입과 개선에 참여
 
-  - title : 역량
+  - title: Personal Project
     layout: list
     content:
-      - layout : left
-        title : 유지보수 업무
+      - layout: top-left
+        title: 금융 데이터 자동 수집 시스템
+        sub_title: Python, SQLite
+        description: |
+          - 공개 금융 데이터의 수집과 저장을 자동화
+          - 원본과 가공 데이터를 분리하고, 가공된 값에서 원본까지 역추적할 수 있도록 설계
 
   - title: 기술 스택
     layout: list
     content:
       - layout: left
         title: BackEnd
-        description: | 
-          - Java
-          - SpringBoot, Spring Legacy
-          - Gradle, Maven
-          - Eclipse, IntelliJ
+        description: |
+          - Java, Spring Boot, Spring Legacy
+          - MyBatis, iBatis
       - layout: left
-        title : DevOps
-        description : |
-          - iBatis, MyBatis
-          - Git
-      - layout : left
-        title : FrontEnd
-        description : |
-          - JavaScript
-          - xPlatform, Nexacro17
+        title: FrontEnd
+        description: |
+          - JSP, JavaScript, jQuery
+          - Nexacro, xPlatform
+      - layout: left
+        title: Database & Tool
+        description: |
+          - Oracle
+          - WhaTap, DBeaver, STS, Git
+
+  - title: 자격증
+    layout: list
+    content:
+      - layout: left
+        title: 정보처리기사
+      - layout: left
+        title: SQLD
 
   - title: 학력
     layout: list
@@ -104,36 +109,27 @@ content:
         title: 건국대학교
         sub_title: 화학공학부 학사
         caption: 2017.02 ~ 2019.08
-        link:
-        link_text: 자세히 보기
-        description: | 
-          - 화학공학, 고분자공확 전공 지식 습득
-          - 졸업 논문 : 바이오매스 기반 폴리우레탄소재의 최근 기술 현황 및 연구동향 분석
+        description: |
+          - 화학공학, 고분자공학 전공
       - layout: top-left
-        title : 충남대학교
-        sub_title : 유기소재 섬유시스템공학과 학사
+        title: 충남대학교
+        sub_title: 유기소재섬유시스템공학과
         caption: 2012.03 ~ 2017.02
-        link:
-        link_text: 자세히 보기
-        description : |
-          -  고분자공학 전공
-      - layout : top-left
-        title : 잠신고등학교
+        description: |
+          - 고분자공학 전공
 
-  - title : 활동
+  - title: 교육
     layout: list
     content:
-      - layout : top-left
+      - layout: top-left
         title: SW 개발자 양성 과정
-        sub_title : 한국소프트웨어 산업협회
+        sub_title: 한국소프트웨어산업협회
         caption: 2022.08 ~ 2023.03
-        link:
-        link_text : 자세히 보기
-        description : |
-          - 개발자 기초 역량 습득
+        description: |
+          - Java, JavaScript, Spring 기반 웹 개발
+
 # Footer
-footer_show_references: true
-references_title: 강민재-jisung1202@naver.com
+footer_show_references: false
 
 # Build settings
 # theme: modern-resume-theme (Use this is you are hosting your resume yourself)
