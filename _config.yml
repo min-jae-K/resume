@@ -18,6 +18,7 @@ darkmode: true
 github_username: min-jae-K
 
 # About Section
+about_profile_image: images/profile.jpeg
 about_content: |
   `개발 경력` : 2023.04 ~ 재직 중
   Java, Spring Boot, JSP, Oracle로 **공공 고용·민원 시스템을 개발하고 운영**합니다. 화면, 서버, SQL을 함께 개발하며, 공통 코드를 건드리지 않고 기존 기능을 지키면서 새 요구를 반영합니다.
