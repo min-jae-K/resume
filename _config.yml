@@ -62,9 +62,11 @@ content:
       - layout: top-left
         title: 금융 데이터 자동 수집 시스템
         sub_title: Python, SQLite
+        link: https://github.com/min-jae-K/market-data-pipeline
         description: |
-          - 공개 금융 데이터의 수집과 저장을 자동화
+          - 미국 ETF 17종의 옵션 데이터를 하루 두 번 자동 수집
           - 원본과 가공 데이터를 분리하고, 가공된 값에서 원본까지 역추적할 수 있도록 설계
+          - 실패와 누락을 스스로 기록하고 알림
 
   - title: 기술 스택
     layout: list
@@ -83,7 +85,7 @@ content:
         title: Database & Tool
         description: |
           - Oracle
-          - WhaTap, DBeaver, STS, Git
+          - WhaTap, Jennifer, DBeaver, STS, Git
 
   - title: 자격증
     layout: list
